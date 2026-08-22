@@ -75,7 +75,8 @@ div[data-testid="stMetric"] {
 st.markdown("""
 <div class="uilg-header">
   <h1>🏭 Unilog Product Intelligence</h1>
-  <p>AI-driven catalog enrichment — extraction, discovery, and validation from raw industrial product data</p>
+  <p>AI-Powered Product Intelligence for Industrial Commerce
+ — extraction, discovery, and validation from raw industrial product data</p>
   <span class="uilg-chip">⚡ Live AI extraction</span>
   <span class="uilg-chip">🔎 Web-verified discovery</span>
   <span class="uilg-chip">🧩 Zero hardcoded lookups</span>
